@@ -8,7 +8,7 @@ The significance of the UoA Degree Planner lies in its response to the challenge
 1. **Course Viewer** - Create an interface for the user to view all courses available from the University of Auckland. Complete course information should be provided with links to course outlines.
 2. **Course Search and Filter** - Create a search feature alongside a filter and sort function for available courses.
 3. **Degree Planner** - Create a tertiary education planner which allows users to plan out entire degrees.
-4. **User Accounts** - Build an account system for users which allows private saving of degrees and other features in the future such as reviewing and rating courses.
+4. **User Accounts** - Build an account system for users with features in the future such as allowing private saving of degrees and reviewing and rating courses.
 5. **Course Ratings** - Allow logged-in users to rate courses, and all users to see others’ course ratings.
 6. **Course Reviews** - Allow logged-in users to review courses, and all users to see others’ course reviews.
 7. **Public Degree Plans** - Allow users to publicise their degree plans. All users can view these plans on a public page and use them as preset templates for their own plans.
