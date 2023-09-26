@@ -38,4 +38,10 @@
 
 
 ## A2
-### DATES
+### 19/9/2023
+- Delegated tasks among team members
+- Assigned roles to each team member
+### 26/9/2023
+- Finalised styles and finished features
+- Finalising documentation
+- Preparing for A2 release 
