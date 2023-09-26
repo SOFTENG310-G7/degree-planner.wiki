@@ -29,4 +29,4 @@ Assignment 2 was done by Group 5, which includes:
 
 All members conducted testing and code reviews.
 
-Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed)
+Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed).
