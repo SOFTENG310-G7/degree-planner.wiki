@@ -1,5 +1,5 @@
 ## A1
-Assignment 1 was done by "The G7", which includes:
+Assignment 1 was done by “The G7’, which includes:
 - Dana Seong [eksk325](https://github.com/eksk325) : Team Lead, UI/UX Designer
 - Tony Lu [ShungFei](https://github.com/ShungFei) : Backend Developer
 - Raymond Luo [rl16432](https://github.com/rl16432) : Backend Lead
@@ -18,13 +18,15 @@ The contributors worked on following sections regarding A1:
 
 
 ## A2
+
 Assignment 2 was done by Group 5, which includes:
+
 - Connor Stevens [cste303](https://github.com/cste303) : 
 - Henry Wang [hwan513](https://github.com/hwan513) : 
-- Jace Ye [rye419](https://github.com/JC4github) : Full stack developer
-- Jasper Lai [klai866](https://lai.nz) : 
+- Jace Ye [rye419](https://github.com/JC4github) : Full-Stack Developer
+- Jasper Lai [klai866](https://lai.nz) : Documentation and Styling lead
 - Joao Madelino [joaomad247](https://github.com/joaomad247) : 
 
-All members were reviewers and testers as well
+All members conducted testing and code reviews.
 
-The contributors worked on following sections regarding A2:
+Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed)
