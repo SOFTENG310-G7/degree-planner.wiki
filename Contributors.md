@@ -15,3 +15,7 @@ The contributors worked on following sections regarding A1:
 - Initialize and Populate Supabase Database ([#5](https://github.com/SOFTENG310-G7/degree-planner/issues/5)) - Raymond Luo, Samuel Yoo
 - Implement UoA Course API ([#11](https://github.com/SOFTENG310-G7/degree-planner/issues/11), [#12](https://github.com/SOFTENG310-G7/degree-planner/issues/12), [#20](https://github.com/SOFTENG310-G7/degree-planner/issues/20)) - Raymond Luo, Samuel Yoo
 - Develop UI for Login, Sign Up, Degree Planning, Profile and Course Page ([#10](https://github.com/SOFTENG310-G7/degree-planner/issues/10), [#13](https://github.com/SOFTENG310-G7/degree-planner/issues/13), [#14](https://github.com/SOFTENG310-G7/degree-planner/issues/14), [#15](https://github.com/SOFTENG310-G7/degree-planner/issues/15), [#16](https://github.com/SOFTENG310-G7/degree-planner/issues/15)) - Tony Lu, Jason Perng, Dana Seong
+
+
+## A2
+Assignment 2 was done by Group 5, which includes:
