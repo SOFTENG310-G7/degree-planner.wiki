@@ -24,3 +24,7 @@ Assignment 2 was done by Group 5, which includes:
 - Jace Ye [rye419](https://github.com/JC4github) : Full stack developer
 - Jasper Lai [klai866](https://lai.nz) : 
 - Joao Madelino [joaomad247](https://github.com/joaomad247) : 
+
+All members were reviewers and testers as well
+
+The contributors worked on following sections regarding A2:
