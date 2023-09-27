@@ -37,5 +37,4 @@ The contributors worked on following sections regarding A2:
 - General refactoring of code base ([#46](https://github.com/SOFTENG310-G7/degree-planner/issues/46), [#47](https://github.com/SOFTENG310-G7/degree-planner/issues/47), [#48](https://github.com/SOFTENG310-G7/degree-planner/issues/48), [#56](https://github.com/SOFTENG310-G7/degree-planner/issues/56)) - Connor Stevens, Jace Ye, Joao Madelino, Trevor Po
 - Improving documentation and Dev-Ops ([#34](https://github.com/SOFTENG310-G7/degree-planner/issues/34), [#38](https://github.com/SOFTENG310-G7/degree-planner/issues/38), [#45](https://github.com/SOFTENG310-G7/degree-planner/issues/45), [#50](https://github.com/SOFTENG310-G7/degree-planner/issues/50), [#59](https://github.com/SOFTENG310-G7/degree-planner/issues/59))- Connor Stevens, Jasper Lai, Trevor Po
 
-
 Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed).
