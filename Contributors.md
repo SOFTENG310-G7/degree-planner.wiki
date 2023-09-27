@@ -30,7 +30,7 @@ Assignment 2 was done by Group 5, which includes:
 
 All members conducted testing and code reviews.
 
-The contributors worked on following sections regarding A1:
+The contributors worked on following sections regarding A2:
 - Implemented ratings functionality that allows users to rate a course and their ratings are stored in Supabase ([#35](https://github.com/SOFTENG310-G7/degree-planner/issues/35), [#41](https://github.com/SOFTENG310-G7/degree-planner/issues/41)) - Joao Madelino, Jace Ye
 - Implemented logout ([#36](https://github.com/SOFTENG310-G7/degree-planner/issues/36)) - Jace Ye
 - Provided users with the ability to reset their password ([#53](https://github.com/SOFTENG310-G7/degree-planner/issues/53)) - Connor Stevens
