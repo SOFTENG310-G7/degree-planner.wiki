@@ -1,5 +1,5 @@
 ## A1
-Assignment 1 was done by “The G7’, which includes:
+Assignment 1 was done by The G7, which includes:
 - Dana Seong [eksk325](https://github.com/eksk325) : Team Lead, UI/UX Designer
 - Tony Lu [ShungFei](https://github.com/ShungFei) : Backend Developer
 - Raymond Luo [rl16432](https://github.com/rl16432) : Backend Lead
