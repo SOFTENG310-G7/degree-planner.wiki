@@ -30,4 +30,12 @@ Assignment 2 was done by Group 5, which includes:
 
 All members conducted testing and code reviews.
 
+The contributors worked on following sections regarding A1:
+- Implemented ratings functionality that allows users to rate a course and their ratings are stored in Supabase ([#35](https://github.com/SOFTENG310-G7/degree-planner/issues/35), [#41](https://github.com/SOFTENG310-G7/degree-planner/issues/41)) - Joao Madelino, Jace Ye
+- Implemented logout ([#36](https://github.com/SOFTENG310-G7/degree-planner/issues/36)) - Jace Ye
+- Provided users with the ability to reset their password ([#53](https://github.com/SOFTENG310-G7/degree-planner/issues/53)) - Connor Stevens
+- General refactoring of code base ([#46](https://github.com/SOFTENG310-G7/degree-planner/issues/46), [#47](https://github.com/SOFTENG310-G7/degree-planner/issues/47), [#48](https://github.com/SOFTENG310-G7/degree-planner/issues/48), [#56](https://github.com/SOFTENG310-G7/degree-planner/issues/56)) - Connor Stevens, Jace Ye, Joao Madelino, Trevor Po
+- Improving documentation and Dev-Ops ([#34](https://github.com/SOFTENG310-G7/degree-planner/issues/34), [#38](https://github.com/SOFTENG310-G7/degree-planner/issues/38), [#45](https://github.com/SOFTENG310-G7/degree-planner/issues/45), [#50](https://github.com/SOFTENG310-G7/degree-planner/issues/50), [#59](https://github.com/SOFTENG310-G7/degree-planner/issues/59))- Connor Stevens, Jasper Lai, Trevor Po
+
+
 Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed).
