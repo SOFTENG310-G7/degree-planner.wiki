@@ -1,12 +1,14 @@
 To enhance the project's folder structure and improve code readability, several changes have been implemented as part of the A2 refactoring:
 
 1. **Folder Structure Refinement**:
+
 A new folder named "pages" has been introduced to centralize all folders containing page.tsx files.
 
    - **Centralization for Page Components**: By introducing the "pages" folder to centralize all `page.tsx` files, the codebase becomes more organized and easier to navigate. This centralized structure simplifies the location of specific page components, making it faster for developers to find and work on them. This improves maintainability by reducing the time and effort required for developers to locate and modify page-related code.
    - **Scalability and Future-Proofing**: Anticipating future additions of new pages, this folder structure refinement is a proactive step. It ensures that as the project grows, the codebase remains manageable. Developers won't need to constantly reconfigure the folder structure as new pages are added, thereby reducing the risk of errors and inconsistencies. This helps maintainability in the long run, as the codebase remains structured and easy to extend.
 
 2. **SVG Asset Refactoring**:
+
 SVG assets have been systematically relocated to an independent folder named "assets."
 
    - **Reduced Code Complexity**: Moving SVG assets to a dedicated "assets" folder simplifies the code on the index page. By reducing clutter in the index page, the code becomes more readable and comprehensible. This change promotes maintainability by making it easier for developers to understand and modify the index page when necessary.
