@@ -21,7 +21,7 @@ The contributors worked on following sections regarding A1:
 
 Assignment 2 was done by Group 5, which includes:
 
-- Connor Stevens [cste303](https://github.com/cste303) : 
+- Connor Stevens [cste303](https://github.com/cste303) : Backend Developer
 - Henry Wang [hwan513](https://github.com/hwan513) : 
 - Jace Ye [rye419](https://github.com/JC4github) : Full-Stack Developer
 - Jasper Lai [klai866](https://lai.nz) : Documentation and Styling lead
