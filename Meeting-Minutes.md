@@ -38,9 +38,12 @@
 
 
 ## A2
-### 19/9/2023
+### 16/9/2023
 - Delegated tasks among team members
 - Assigned roles to each team member
+### 22/9/2023
+- Checked on people's progress with tasks
+- Finished up ratings functionality
 ### 26/9/2023
 - Finalised styles and finished features
 - Finalising documentation
