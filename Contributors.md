@@ -24,7 +24,7 @@ Assignment 2 was done by Group 5, which includes:
 - Connor Stevens [cste303](https://github.com/cste303) : Backend Developer
 - Henry Wang [hwan513](https://github.com/hwan513) : Continuous Integration
 - Jace Ye [rye419](https://github.com/JC4github) : Full-Stack Developer
-- Jasper Lai [klai866](https://lai.nz) : Documentation and Styling lead
+- [Jasper Lai](https://lai.nz) : Documentation and Styling lead
 - Joao Madelino [joaomad247](https://github.com/joaomad247) : Front-end Developer
 - Trevor Po [tpo920](https://github.com/tpo920) : Front-end Developer
 
