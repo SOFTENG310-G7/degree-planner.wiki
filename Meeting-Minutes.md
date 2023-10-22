@@ -48,3 +48,21 @@
 - Finalised styles and finished features
 - Finalising documentation
 - Preparing for A2 release 
+
+## A3
+### 30/9/2023
+- Quick overview of A3
+- Delegated tasks and assigned roles among team members
+
+### 09/10/2023
+- Progress checkup among team members
+- Initial brainstorm of ASIE ideas
+- Completed displaying displaying rated courses on profile page
+
+### 19/10/2023
+- Finalising documentation and final features
+- Fixing bugs and refactoring codebase
+- Presentation preparation
+- Preparing A3 release
+
+
