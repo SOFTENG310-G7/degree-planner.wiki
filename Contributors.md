@@ -52,6 +52,12 @@ Assignment 3 was done by Group 5, which includes:
 All members conducted testing and code reviews.
 
 The contributors worked on following sections regarding A3:
-
+- Implemented leaving course reviews ([#66](https://github.com/SOFTENG310-G7/degree-planner/issues/66)) - Jace Lai
+- Implemented a functional contact form ([#63](https://github.com/SOFTENG310-G7/degree-planner/issues/63)) - Connor Stevens
+- Displaying rated and saved courses in profile page ([#16](https://github.com/SOFTENG310-G7/degree-planner/issues/16)), ([#69](https://github.com/SOFTENG310-G7/degree-planner/issues/69)), ([#73](https://github.com/SOFTENG310-G7/degree-planner/issues/73)), ([#86](https://github.com/SOFTENG310-G7/degree-planner/issues/86)) - Jace Ye, Trevor Po, Joao Madelino
+- Implementing a search filter in courses ([#88](https://github.com/SOFTENG310-G7/degree-planner/issues/88)) - Henry Wang
+- Bug fixes ([#78](https://github.com/SOFTENG310-G7/degree-planner/issues/78)), ([#94](https://github.com/SOFTENG310-G7/degree-planner/issues/94)) - Connor Stevens, Henry Wang
+- GUI refinements ([#83](https://github.com/SOFTENG310-G7/degree-planner/issues/83))- Jasper Lai
+- Codebase refactoring ([#87](https://github.com/SOFTENG310-G7/degree-planner/issues/87)), ([#95](https://github.com/SOFTENG310-G7/degree-planner/issues/95)) - Jasper Lai
 
 Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed).
