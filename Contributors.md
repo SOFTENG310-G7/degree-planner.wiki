@@ -30,6 +30,8 @@ Undertaken by Group 5, which includes:
 
 All members conducted testing and code reviews.
 
+Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed). Key contributions are outlined below.
+
 ### Assignment 2
 
 The contributors worked on following sections regarding A2:
@@ -51,5 +53,3 @@ The contributors worked on following sections regarding A3:
 - Bug fixes ([#76](https://github.com/SOFTENG310-G7/degree-planner/issues/76)), ([#93](https://github.com/SOFTENG310-G7/degree-planner/issues/93)) – Connor Stevens, Henry Wang
 - GUI refinements ([#83](https://github.com/SOFTENG310-G7/degree-planner/issues/83)) – Jasper Lai
 - Codebase refactoring ([#87](https://github.com/SOFTENG310-G7/degree-planner/issues/87)) – Jasper Lai
-
-Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed).
