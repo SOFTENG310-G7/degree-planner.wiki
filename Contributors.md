@@ -51,5 +51,5 @@ The contributors worked on following sections regarding A3:
 - Displaying rated and saved courses in profile page ([#16](https://github.com/SOFTENG310-G7/degree-planner/issues/16)), ([#69](https://github.com/SOFTENG310-G7/degree-planner/issues/69)), ([#73](https://github.com/SOFTENG310-G7/degree-planner/issues/73)), ([#86](https://github.com/SOFTENG310-G7/degree-planner/issues/86)) – Jace Ye, Trevor Po, Joao Madelino
 - Implementing a search filter in courses ([#88](https://github.com/SOFTENG310-G7/degree-planner/issues/88)) – Joao Madelino
 - Bug fixes ([#76](https://github.com/SOFTENG310-G7/degree-planner/issues/76)), ([#93](https://github.com/SOFTENG310-G7/degree-planner/issues/93)) – Connor Stevens, Henry Wang
-- GUI refinements ([#83](https://github.com/SOFTENG310-G7/degree-planner/issues/83)) – Jasper Lai
+- GUI refinements ([#83](https://github.com/SOFTENG310-G7/degree-planner/issues/83)), ([#91](https://github.com/SOFTENG310-G7/degree-planner/issues/91)) – Jasper Lai, Henry Wang
 - Codebase refactoring ([#87](https://github.com/SOFTENG310-G7/degree-planner/issues/87)) – Jasper Lai
