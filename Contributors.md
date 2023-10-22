@@ -38,4 +38,20 @@ The contributors worked on following sections regarding A2:
 - General refactoring of code base ([#46](https://github.com/SOFTENG310-G7/degree-planner/issues/46), [#47](https://github.com/SOFTENG310-G7/degree-planner/issues/47), [#48](https://github.com/SOFTENG310-G7/degree-planner/issues/48), [#56](https://github.com/SOFTENG310-G7/degree-planner/issues/56)) – Connor Stevens, Jace Ye, Joao Madelino, Trevor Po
 - Improving documentation and Dev-Ops ([#34](https://github.com/SOFTENG310-G7/degree-planner/issues/34), [#38](https://github.com/SOFTENG310-G7/degree-planner/issues/38), [#45](https://github.com/SOFTENG310-G7/degree-planner/issues/45), [#50](https://github.com/SOFTENG310-G7/degree-planner/issues/50), [#59](https://github.com/SOFTENG310-G7/degree-planner/issues/59)) – Connor Stevens, Jasper Lai, Trevor Po, Henry Wang
 
+## A3
+
+Assignment 3 was done by Group 5, which includes:
+
+- Connor Stevens [cste303](https://github.com/cste303) : Backend Developer
+- Henry Wang [hwan513](https://github.com/hwan513) : Continuous Integration
+- Jace Ye [rye419](https://github.com/JC4github) : Full-Stack Developer
+- [Jasper Lai](https://lai.nz) : Documentation and Styling lead
+- Joao Madelino [joaomad247](https://github.com/joaomad247) : Front-end Developer
+- Trevor Po [tpo920](https://github.com/tpo920) : Front-end Developer
+
+All members conducted testing and code reviews.
+
+The contributors worked on following sections regarding A3:
+
+
 Individual contributions can be traced by browsing [closed issues](https://github.com/SOFTENG310-G7/degree-planner/issues?q=is%3Aissue+is%3Aclosed).
